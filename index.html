@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Atelier Noir — cozinha autoral, experiências memoráveis.">
+  <title>Atelier Noir | Cozinha Autoral</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="nav">
+      <a class="logo" href="#inicio" aria-label="Atelier Noir">ATELIER <span>NOIR</span></a>
+      <div class="nav-links">
+        <a href="#experiencia">Experiência</a>
+        <a href="#menu">Menu</a>
+        <a href="#reserva">Reservas</a>
+      </div>
+      <a class="nav-button" href="#reserva">Reservar mesa</a>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">COZINHA AUTORAL · SÃO PAULO</p>
+      <h1>Uma noite.<br><em>Uma memória.</em></h1>
+      <p class="hero-copy">Ingredientes brasileiros, técnica contemporânea e uma atmosfera criada para transformar o jantar em experiência.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#menu">Conheça o menu</a>
+        <a class="button button-ghost" href="#experiencia">Descubra o Atelier</a>
+      </div>
+    </div>
+    <div class="scroll-note">ROLE PARA EXPLORAR ↓</div>
+  </header>
+
+  <main>
+    <section class="intro section" id="experiencia">
+      <div class="section-label">01 / A CASA</div>
+      <div class="intro-grid">
+        <div>
+          <p class="eyebrow">MAIS QUE UM RESTAURANTE</p>
+          <h2>Onde o detalhe<br><em>faz diferença.</em></h2>
+        </div>
+        <div class="intro-text">
+          <p>O Atelier Noir nasceu da vontade de criar um lugar onde gastronomia, arquitetura e hospitalidade conversassem na mesma linguagem.</p>
+          <p>Nosso menu muda com as estações e valoriza produtores locais, ingredientes brasileiros e combinações inesperadas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature section">
+      <div class="feature-card">
+        <span>01</span>
+        <h3>Ingredientes</h3>
+        <p>Seleção cuidadosa de pequenos produtores e ingredientes da estação.</p>
+      </div>
+      <div class="feature-card active">
+        <span>02</span>
+        <h3>Criação</h3>
+        <p>Pratos autorais construídos para equilibrar sabor, textura e surpresa.</p>
+      </div>
+      <div class="feature-card">
+        <span>03</span>
+        <h3>Atmosfera</h3>
+        <p>Uma sala intimista, iluminação baixa e uma trilha sonora pensada para a noite.</p>
+      </div>
+    </section>
+
+    <section class="menu section" id="menu">
+      <div class="section-label">02 / MENU</div>
+      <div class="menu-heading">
+        <div>
+          <p class="eyebrow">MENU EXPERIÊNCIA</p>
+          <h2>Escolha seu<br><em>momento.</em></h2>
+        </div>
+        <p>Três percursos, uma mesma filosofia: deixar a cozinha contar a história.</p>
+      </div>
+
+      <form class="menu-options" id="menuForm">
+        <label class="menu-option">
+          <input type="radio" name="menu" value="essencial" checked>
+          <span class="radio"></span>
+          <span class="option-number">01</span>
+          <span class="option-content">
+            <strong>Essencial</strong>
+            <small>5 etapas · R$ 249 por pessoa</small>
+          </span>
+          <span class="arrow">↗</span>
+        </label>
+
+        <label class="menu-option">
+          <input type="radio" name="menu" value="atelier">
+          <span class="radio"></span>
+          <span class="option-number">02</span>
+          <span class="option-content">
+            <strong>Atelier</strong>
+            <small>7 etapas · R$ 329 por pessoa</small>
+          </span>
+          <span class="arrow">↗</span>
+        </label>
+
+        <label class="menu-option">
+          <input type="radio" name="menu" value="degustacao">
+          <span class="radio"></span>
+          <span class="option-number">03</span>
+          <span class="option-content">
+            <strong>Degustação Noir</strong>
+            <small>9 etapas · R$ 419 por pessoa</small>
+          </span>
+          <span class="arrow">↗</span>
+        </label>
+
+        <button class="button button-primary menu-submit" type="submit">Selecionar experiência</button>
+      </form>
+
+      <p class="selection-message" id="selectionMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="quote section">
+      <p class="eyebrow">NOSSA FILOSOFIA</p>
+      <blockquote>“A melhor parte de uma refeição é aquilo que continua com você depois dela.”</blockquote>
+      <span>— Atelier Noir</span>
+    </section>
+
+    <section class="reservation section" id="reserva">
+      <div>
+        <div class="section-label">03 / RESERVAS</div>
+        <p class="eyebrow">SUA MESA ESTÁ ESPERANDO</p>
+        <h2>Vamos fazer<br><em>essa noite acontecer?</em></h2>
+        <p>Terça a sábado · 19h às 23h30<br>Rua Harmonia, 180 · Vila Madalena · São Paulo</p>
+      </div>
+
+      <form class="reservation-form" id="reservationForm">
+        <label>Seu nome<input type="text" id="name" placeholder="Como podemos chamar você?" required></label>
+        <label>Data<input type="date" id="date" required></label>
+        <label>Horário
+          <select id="time" required>
+            <option value="">Selecione</option>
+            <option>19:00</option>
+            <option>20:00</option>
+            <option>21:00</option>
+            <option>22:00</option>
+          </select>
+        </label>
+        <label>Pessoas
+          <select id="people" required>
+            <option value="">Selecione</option>
+            <option>2 pessoas</option>
+            <option>3 pessoas</option>
+            <option>4 pessoas</option>
+            <option>5+ pessoas</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit">Solicitar reserva</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">ATELIER <span>NOIR</span></div>
+    <p>© 2026 Atelier Noir · Projeto conceitual para portfólio</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
